@@ -25,7 +25,7 @@
 
 ## 🔥 News
 
-- 🎉 **[2026-12-01]** PhysMind has been accepted to **AAAI 2027**!
+- 🎉 **[2026-12-01]** PhysMind has been accepted to AAAI 2027!
 - 🚀 **[2026-10-17]** Check out [**Asking the World (ATW)**](https://github.com/zengsx23/Asking-the-World), our latest follow-up to PhysMind, featuring broader material support, more agentic world modeling and probing, and stronger physical reasoning performance.
 - 🎉 **[2026-08-25]** Code and reproduction instructions released.
 - 📄 **[2026-08-05]** PhysMind released on arXiv.
